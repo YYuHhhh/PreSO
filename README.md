@@ -16,6 +16,6 @@ Across five math benchmarks, PreSO improves mean peak accuracy over the base mod
 
 ## Training curves
 
-These curves come from an additional 500-step run with the same settings as our main experiments.
+These curves come from a 500-step run with the same settings as our main experiments.
 
 ![PreSO training curves over 500 steps. The shaded region marks the first 150 warm-up steps.](assets/PreSO-training-curves.png)
